@@ -1,0 +1,14 @@
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Maven
+target/
+
+# Environment / secrets
+.env
+*.env
+
+# Logs
+*.log
