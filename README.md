@@ -1,6 +1,5 @@
 
 ## API Endpoints
-
 Base URL:
 `http://localhost:8080/api/tasks`
 
@@ -157,7 +156,9 @@ CREATE DATABASE task_manager_db;
 Configure the application using an environment variable for the database password:
 
 spring.datasource.url=jdbc:mysql://localhost:3306/task_manager_db
+
 spring.datasource.username=taskuser
+
 spring.datasource.password=${DB_PASSWORD}
 
 Set the environment variable on Windows:
